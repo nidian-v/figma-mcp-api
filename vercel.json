@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "figma_http_api.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "figma_http_api.py"
+    }
+  ],
+  "env": {
+    "FIGMA_TOKEN": "@figma_token",
+    "API_KEY": "@api_key"
+  }
+}
+
